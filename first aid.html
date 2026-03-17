@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Header */
+header {
+  padding: 60px;
+  text-align: center;
+  background: #1abc9c;
+  color: white;
+}
+
+/* Top navigation bar */
+.navbar {
+  display: flex;
+  background-color: #333;
+}
+
+/* Navigation bar links */
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Column container */
+.container {  
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Sidebar/left column */
+.side {
+  flex: 30%;
+  background-color: #f1f1f1;
+  padding: 20px;
+}
+
+/* Main column */
+.main {
+  flex: 70%;
+  background-color: white;
+  padding: 20px;
+}
+
+/* Fake image, just for this example */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+}
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+  .container, .navbar {   
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+
+
+<!-- Header -->
+<header>
+  <h1>SISM CCA Program</h1>
+</header>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="about.html">About CCA</a>
+  <a href="cca clubs.html">CCA Clubs</a>
+</div>
+
+<!-- Content Container -->
+<div class="container">
+   <div class="main">
+    <h2>CCA Activities</h2>
+    <h5>Clubs at SISM</h5>
+   
+<h1>First Aid Club – CCA Overview</h1>
+
+<h1>Definition, Description & Objective</h1>
+<p>First Aid Club is an activity that teaches students basic first aid and Basic Life Support (BLS).
+The objective is to help students learn how to respond calmly and correctly during emergencies and to increase awareness of health and safety.</p>
+
+<h1>Suitable Students & Why Join</h1>
+<p>Suitable for students who are interested in learning life-saving skills.
+Students should join to gain useful knowledge, confidence, and the ability to help others during emergencies.</p>
+
+<h1>Skills to Be Gained</h1>
+<ol>  
+   <li>Basic Life Support (BLS)</li>
+   <li>Basic first aid skills</li>
+</ol>
+
+
+<h1>Activity Details</h1>
+<ol>  
+   <li>Day: Tuesday</li>
+   <li>Time: 15:30 PM - 16:30 PM</li>
+   <li>Venue: D108</li>
+   <li>Advisor: Teacher Ain</li>
+</ol>
+
+	
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <h2>Footer</h2>
+</footer>
+
+</body>
+</html>
+
